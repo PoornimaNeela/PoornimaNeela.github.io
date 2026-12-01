@@ -1,0 +1,17 @@
+.site-header {
+  background-color: #c4714f;
+  border-top: none;
+  border-bottom: none;
+}
+
+.site-title, .site-title:visited {
+  color: #fdf6ec !important;
+}
+
+.site-nav .page-link {
+  color: #fdf6ec !important;
+}
+
+.site-nav .menu-icon > svg path {
+  fill: #fdf6ec;
+}

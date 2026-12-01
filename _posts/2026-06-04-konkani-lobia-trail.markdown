@@ -5,21 +5,21 @@ date: 2026-06-04
 categories: [Backpacking]
 ---
 
-A tangy black-eyed pea curry, dehydrated and trail-ready. This one has been tested on multi-day trips and holds up well — rehydrates nicely and actually tastes like real food after a long day.
+A tangy black-eyed pea curry, dehydrated and trail-ready. This one has been tested on multi day trips and holds up well – rehydrates nicely and actually tastes like real food after a long day.
 
 ![Konkani Lobia on the trail](/assets/images/lobia.jpg){: style="width:100%; border-radius:12px; margin: 1em 0;"}
 
 ---
 
-**Flavor profile:** Mildly tangy with a good coconut base. Cumin and coriander should come through clearly — worth making your own powders at home before the trip.
+**Flavor profile:** Mildly tangy with a good coconut base. Cumin and coriander should come through clearly – worth making your own powders at home before the trip.
 
-For cumin: dry roast on a cast iron, medium heat, stirring constantly for ~30 seconds until you get that earthy smell. If it burns even slightly, toss and start over — it turns bitter fast.
+For cumin: dry roast on a cast iron, medium heat, stirring constantly for ~30 seconds until you get that earthy smell. If it burns even slightly, toss and start over – it turns bitter fast.
 
 For coriander: same pan, medium heat, ~40 seconds until fragrant.
 
 **Heat:** Mild to medium. Solid for a cold night out.
 
-**Note:** Dehydration takes some of the spice away. Option — carry a small bag of extra cumin+coriander powder and dehydrated green chili powder (chop green chilies, dehydrate, pulse in a blender) to adjust on trail.
+**Note:** Dehydration takes some of the spice away. Option – carry a small bag of extra cumin+coriander powder and dehydrated green chili powder (chop green chilies, dehydrate, pulse in a blender) to adjust on trail.
 
 ---
 
@@ -97,7 +97,7 @@ For coriander: same pan, medium heat, ~40 seconds until fragrant.
 ## At Home — Dehydrating the Curry
 
 **1. Cook the curry (Instant Pot)**
-Sauté mustard seeds in oil until they crackle. Add curry leaves, cumin, coriander, garlic, onion, and tomatoes. Cook until tomatoes soften, about 3 minutes. Add cayenne, black-eyed peas, salt, and 2 cups water. Pressure cook on high for 10 minutes. Let simmer to reduce excess water after cooking.
+Sauté mustard seeds in oil until they crackle. Add curry leaves, garlic, and the cut onion. Once the onion is cooked throw in tomatoes. Cook until tomatoes soften, about 3 minutes. Next add the coriander powder, cumin powder, and red chilli powder. Cook for a minute unril the rae smell disappears. Add black-eyed peas, salt, and 2 cups water. Pressure cook on high for 10 minutes. Let simmer to reduce excess water after cooking.
 
 **2. Dehydrate the curry**
 Spread cooked curry thinly on dehydrator trays. Dehydrate at 135°F for 8–10 hours until completely dry and crumbly. Break into pieces and store in a zip-lock bag.
@@ -116,7 +116,7 @@ Cook rice normally. Spread on dehydrator trays at 135°F for 6–8 hours until d
 Soak tamarind in a little hot water. Optionally rehydrate beans and squash separately to reduce cook time.
 
 **2. Cook**
-Heat oil in your pot. Add mustard seeds — once they splutter, add garlic/onion granules, red chili, and curry leaves. Add dehydrated curry, tamarind water, and enough water to cover. Dissolve coconut milk powder in water and add. Adjust water as needed.
+Optional: Heat oil in your pot. Add mustard seeds — once they splutter, add garlic/onion granules, red chili, and curry leaves. Add dehydrated curry, tamarind water (carry dried tamaring on the trail), and enough water to cover. Dissolve coconut milk powder in water and add. Adjust water as needed.
 
 **3. Simmer**
 Cook for ~15 minutes, stirring occasionally, until everything is rehydrated and the curry is thick.
@@ -136,6 +136,8 @@ Ladle curry over rice. Adjust spice with extra cumin/coriander powder or green c
 **Scaling up:** For ~20 servings, use 2 cups dry black-eyed peas with 2 cups water in the IP. High pressure, 10 minutes, then simmer to reduce.
 
 **Butternut squash:** Steam 1 minute in IP, dehydrate at 135°F for 8 hours.
+
+**Black-eyed peas cook time: Don't overcook it since you will be dehydrating and rehydrating with boiling water later.All of this helps soften the beans further**
 
 ---
 

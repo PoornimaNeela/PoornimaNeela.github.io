@@ -14,7 +14,7 @@ Side note to family & friends – if you have a recipe you'd like me to document
 </span>
 
 <span style="color: #888; font-size: 0.9em;">
-*A special thank you to my sister-in-law Preethi Venkatesan for the push to finally start this – it wouldn't exist without her. 🙏*
+*A special thank you to my sister-in-law Preethi for the push to finally start this – it wouldn't exist without her. 🙏*
 </span>
 
 <span style="color: #888; font-size: 0.7em;">
